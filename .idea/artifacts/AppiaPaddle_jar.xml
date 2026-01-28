@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="AppiaPaddle:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/AppiaPaddle_jar</output-path>
+    <root id="archive" name="AppiaPaddle.jar">
+      <element id="module-output" name="AppiaPaddle" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$MAVEN_REPOSITORY$/com/google/protobuf/protobuf-java/3.25.5/protobuf-java-3.25.5.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
