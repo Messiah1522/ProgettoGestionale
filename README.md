@@ -1,0 +1,1 @@
+Il progetto consiste in un semplice gestionale con interfaccia grafica sviluppato interamente in Java. È stato realizzato come esercitazione per mettere in pratica la programmazione orientata agli oggetti e la creazione di applicazioni desktop con gestione e visualizzazione dei dati.
